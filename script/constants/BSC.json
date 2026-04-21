@@ -1,0 +1,44 @@
+{
+    "feeManager": "0x7c7Faf397dAC2a9Ae6FD902B47e36810913ca644",
+    "allowedManager": "0x7c7Faf397dAC2a9Ae6FD902B47e36810913ca644",
+    "team": "0x7c7Faf397dAC2a9Ae6FD902B47e36810913ca644",
+    "emergencyCouncil": "0x7c7Faf397dAC2a9Ae6FD902B47e36810913ca644",
+    "WETH": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+    "whitelistTokens": [
+        "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+        "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+        "0x55d398326f99059fF775485246999027B3197955"
+    ],
+    "pools": [
+        {
+            "stable": false,
+            "tokenA": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+            "tokenB": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d"
+        },
+        {
+            "stable": true,
+            "tokenA": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+            "tokenB": "0x55d398326f99059fF775485246999027B3197955"
+        }
+    ],
+    "poolsAero": [
+        {
+            "stable": false,
+            "token": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c"
+        }
+    ],
+    "minter": {
+        "liquid": [
+            {
+                "amount": 50000000000000000000000000,
+                "wallet": "0x7c7Faf397dAC2a9Ae6FD902B47e36810913ca644"
+            }
+        ],
+        "locked": [
+            {
+                "amount": 10000000000000000000000000,
+                "wallet": "0x7c7Faf397dAC2a9Ae6FD902B47e36810913ca644"
+            }
+        ]
+    }
+}
